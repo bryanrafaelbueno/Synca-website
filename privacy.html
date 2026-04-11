@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | Synca</title>
+    <link rel="stylesheet" href="assets/index.css">
+    <link rel="icon" type="image/png" href="assets/Synca.png">
+</head>
+
+<body>
+    <navbar>
+        <div class="logo-container">
+            <a href="index.html">
+                <img src="assets/Synca.png" alt="Synca Logo">
+            </a>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="tos.html">Terms</a>
+            <a href="https://github.com/bryanrafaelbueno/synca" class="btn-small">GitHub</a>
+        </div>
+    </navbar>
+
+    <main class="policy-container">
+        <h1>Privacy Policy</h1>
+        <div class="policy-content">
+            <section>
+                <h2>1. Introduction</h2>
+                <p>Synca is an open-source application designed to synchronize local files with Google Drive. We take
+                    your privacy seriously. This policy explains how we handle your data.</p>
+            </section>
+
+            <section>
+                <h2>2. Data Collection and Usage</h2>
+                <p>Synca does not collect, store, or transmit any of your personal data to our own servers. All
+                    synchronization processes occur directly between your local machine and Google Drive APIs.</p>
+                <p><strong>Specifically regarding Google User Data:</strong></p>
+                <ul>
+                    <li><strong>Google Drive Scopes:</strong> Synca requests access to your Google Drive files
+                        (<code>https://www.googleapis.com/auth/drive.file</code> or similar) solely to perform file
+                        synchronization tasks you initiate.</li>
+                    <li><strong>Authentication:</strong> We use OAuth2 for authentication. Your Google credentials
+                        (passwords) are never seen or stored by Synca. The application only stores an encrypted refresh
+                        token locally on your machine to maintain the connection.</li>
+                </ul>
+                <p
+                    style="background: var(--glass-bg); padding: 1.5rem; border-left: 4px solid var(--accent-primary); border-radius: 8px;">
+                    <strong>Google API Services User Data Policy:</strong><br>
+                    Synca's use and transfer to any other app of information received from Google APIs will adhere to
+                    the <a href="https://developers.google.com/terms/api-services-user-data-policy"
+                        style="color: var(--accent-primary);">Google API Services User Data Policy</a>, including the
+                    Limited Use requirements.
+                </p>
+            </section>
+
+            <section>
+                <h2>3. Data Sharing</h2>
+                <p>We do not share your data with any third parties. Your data remains on your local device and within
+                    your own Google Drive account.</p>
+            </section>
+
+            <section>
+                <h2>4. Security</h2>
+                <p>Synca uses standard secure protocols (HTTPS) to communicate with Google APIs. Being open-source, the
+                    community can audit our source code at any time to verify our security practices.</p>
+            </section>
+
+            <section>
+                <h2>5. Contact</h2>
+                <p>If you have any questions about this Privacy Policy, please contact us at
+                    <strong>support@synca.app</strong>.
+                </p>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="tos.html">Terms of Service</a>
+                <a href="https://github.com/bryanrafaelbueno/synca">Source Code</a>
+            </div>
+            <p style="color: var(--text-muted); font-size: 0.8rem;">Last Updated: April 11, 2026</p>
+        </div>
+    </footer>
+</body>
+
+</html>

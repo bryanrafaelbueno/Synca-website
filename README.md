@@ -1,66 +1,28 @@
-# Synca Website
-<img src="./assets/SyncaWhite.png" alt="Synca Logo" width="600"/>
-Official website for **Synca**, a lightweight and open-source Google Drive synchronization app for Linux and Windows.
+# Synca Static Website
 
-## 🌐 About
+![Synca Logo](assets/Synca.png)
 
-This repository hosts the static website for Synca, including:
+This repository hosts the static landing page and policy documents for **Synca** (Google Drive file synchronization client).
 
-* 🏠 Landing page (project overview)
-* 🔐 Privacy Policy (required for Google OAuth)
-* 📦 Download links (future)
-* 📖 Documentation (future)
-
-## 🚀 About Synca
-
-Synca is a desktop application designed to provide a simple and efficient way to synchronize files with Google Drive on Linux and Windows.
-
-### Features
-
-* 🔄 Two-way file synchronization
-* ☁️ Google Drive integration
-* 🐧 Native Linux support
-* 🪟 Windows support
-* ⚡ Lightweight and fast
-* 🔓 Open source
-
-## 🔐 Privacy
-
-Synca respects your privacy.
-
-* Your Google account is used only for file synchronization
-* No data is stored on external servers
-* All operations are performed locally on your machine
-
-👉 Full privacy policy: `/privacy.html`
-
-## 🛠️ Development
-
-This website is a simple static site and can be served locally:
-
-```bash
-# Using Python
-python -m http.server
-
-# Or using Node
-npx serve
-```
+## 🚀 Purpose
+- **Google OAuth2 Verification**: Provides the required public homepage, privacy policy, and terms of service for Google Cloud Console verification.
+- **Landing Page**: A high-end visual showcase for the Synca project.
+- **Hosted at**: [synca.github.io](https://synca.github.io)
 
 ## 📁 Structure
+- `index.html`: The main landing page.
+- `privacy.html`: Comprehensive privacy policy with Google-mandated disclaimers.
+- `tos.html`: Terms of Service.
+- `assets/`: 
+    - `index.css`: Centralized modern glassmorphism design system.
+    - `Synca.png`: Application logo.
+## 🛠️ Local Development
+To preview the site locally:
+1. Open `index.html` in any web browser.
+2. Alternatively, use a simple HTTP server:
+   ```bash
+   npx serve .
+   ```
 
-```
-/
-├── index.html        # Landing page
-├── privacy.html      # Privacy policy
-├── assets/           # Images, styles, etc
-└── README.md
-```
-
-## 🔗 Links
-
-* Main repository: https://github.com/bryanrafaelbueno/Synca
-* Website: https://bryanrafaelbueno.github.io/synca.github.io/
-
-## 📄 License
-
-This project is licensed under the MIT License.
+## ⚖️ License
+This website design and content are provided under the MIT License by the Synca Contributors.
