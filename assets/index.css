@@ -155,22 +155,51 @@ navbar {
 }
 
 .btn {
-    display: inline-block;
-    padding: 1rem 2.5rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.8rem 1.8rem;
     background: var(--accent-primary);
     color: white;
     text-decoration: none;
-    border-radius: 50px;
+    border-radius: 12px;
     font-weight: 600;
     transition: var(--transition);
-    border: none;
+    border: 1px solid rgba(255, 255, 255, 0.1);
     cursor: pointer;
+    font-size: 0.95rem;
 }
 
 .btn:hover {
     background: var(--accent-secondary);
-    box-shadow: 0 0 30px rgba(168, 85, 247, 0.4);
-    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(168, 85, 247, 0.3);
+    transform: translateY(-2px);
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.btn svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+}
+
+.btn-secondary {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.download-group {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 2.5rem;
 }
 
 footer {
