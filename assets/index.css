@@ -41,8 +41,8 @@ h3,
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
-    padding: 2rem;
+    justify-content: flex-start;
+    padding: 7.5rem 2rem 2rem;
     background: no-repeat center center/cover color-mix(in srgb, var(--bg-dark) 80%, var(--accent-primary));
 }
 
@@ -200,6 +200,18 @@ navbar {
     gap: 1rem;
     flex-wrap: wrap;
     margin-top: 2.5rem;
+}
+
+.download-note {
+    margin-top: 1rem;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+.download-note a {
+    color: var(--text-main);
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
 footer {
